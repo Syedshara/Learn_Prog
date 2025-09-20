@@ -1,0 +1,1 @@
+DATABASE_URL = "postgresql://neondb_owner:npg_mWi5PfheZEs2@ep-winter-fire-a1kh4ssc-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"

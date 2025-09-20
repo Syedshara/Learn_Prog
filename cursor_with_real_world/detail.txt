@@ -1,0 +1,3 @@
+Yes, that is exactly correct. You have perfectly understood the relationship.
+
+We are directly using a cursor in SQL, but it is our backend application that is acting as the "user" who is creating and controlling that SQL cursor.
